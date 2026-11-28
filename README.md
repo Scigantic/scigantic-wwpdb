@@ -17,6 +17,8 @@ The CCD is the reference chemistry for every small molecule, ligand, ion, and mo
 
 The whole dictionary is a single 45,000-file directory. Mirroring or FUSE-mounting it is awkward: the public autoindex either truncates (files.wwpdb.org caps at 2,000 entries) or is slow to list (the complete mirror is 50k entries). So this library never lists the tree. It fetches exactly what you ask for, over HTTP, in three tiers so exploring stays fast:
 
+## Quickstart
+
 ```python
 import scigantic_wwpdb as ccd
 
